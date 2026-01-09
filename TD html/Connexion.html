@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="hppts://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        section {
+            width: 50%;
+            border: 1px solid;
+            border-radius: 5px;
+            margin-left: 25%;
+            color: black;
+        }
+
+        h4 {
+            text-align: center;
+            background-color: lightgrey;
+            padding: 10px;
+            color: black;
+        }
+
+        #info {
+            background-color: rgba(203, 226, 236, 0.849);
+            margin: 5px;
+            color: rgb(11, 55, 72);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        input {
+            padding: 6px;
+            border-radius: 5px;
+            width: 80%;
+            margin: 10px;
+            margin-right: 5%;
+
+        }
+
+        button {
+            padding: 4px;
+            color: black;
+            border-radius: 5px;
+            width: 120px;
+            height: 35px;
+            margin-left: 5%;
+            margin-bottom: 15px;
+            margin-right: 5%;
+
+        }
+
+        .divbtn button {
+            background-color: rgb(42, 190, 249);
+            border-color: rgb(42, 190, 249);
+        }
+
+        .divbtn {
+            margin-left: 70%;
+        }
+
+        .btn-orange {
+            background-color: orange;
+            border-color: orange;
+        }
+
+        .btn-bleu {
+            background-color: blue;
+            border-color: blue;
+        }
+
+        .btn-green {
+            background-color: rgb(28, 210, 28);
+            border-color: rgb(28, 210, 28);
+        }
+
+        .lien {
+            background-color: rgb(28, 210, 28);
+            border-color: rgb(28, 210, 28);
+            padding: 1px;
+            color: white;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .actions {
+            margin-left: 15%;
+            display: flex;
+            justify-content: space-between;
+            margin-right: 15%;
+        }
+
+        .button {
+            background-color: rgb(249, 247, 247);
+            border-color: rgb(249, 247, 247);
+            border: 5px;
+            width: 50%;
+        }
+
+
+
+        .input-box {
+            display: flex;
+            align-items: center;
+            border: 1px;
+            border-radius: 5px;
+            padding: 0 10px;
+            margin-bottom: 15px;
+            margin-left: 15%;
+            margin-right: 15%;
+
+        }
+
+        .input-box i {
+            color: grey;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+
+        .input-box input {
+            border: none;
+            outline: none;
+            width: 100%;
+            padding: 10px 0;
+        }
+
+        section.button {
+            margin-top: 20px;
+        }
+
+        .ligne {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        
+    </style>
+</head>
+
+
+<body>
+    <section>
+        <h4>Espace étudiants</h4>
+        <div id="info">Veuillez renseigner le nom d'utilisateur et le mot de passe</div>
+        <form>
+          
+
+            <div class="input-box ">
+                <i class="fa fa-user"></i>
+                <input type="text" placeholder="Nom d'utilisateur">
+            </div>
+            <div class="input-box">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Mot de passe">
+
+            </div>
+            <div class="divbtn">
+                <button>Se connecter</button>
+            </div>
+        </form>
+    </section>
+    <section class="button">
+        <div class="actions">
+            <button class="div btn-orange">Mot de passe oublié?</button>
+            <button class="div btn-bleu">Vérifier autorisation?</button>
+            <a href="Compte.html" class="lien">Créer un compte</a>
+        </div>
+    </section>
+</body>

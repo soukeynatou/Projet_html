@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte</title>
+</head>
+
+<body>
+    <style>
+        .Compte {
+            width: 50%;
+            border-radius: 5px;
+            margin-left: 25%;
+            color: black;
+            text-align: center;
+            padding: 2px;
+            background-color: lightgrey;
+        }
+
+        ul {
+            width: 70%;
+            margin-left: 30%;
+            color: red;
+            padding: 10px;
+        }
+
+        fieldset {
+            width: 50%;
+            border: 1px solid;
+            border-radius: 5px;
+            margin-left: 25%;
+            padding-bottom: 20px;
+        }
+
+        th {
+            text-align: left;
+        }
+
+        .identifiant {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .nom {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .prenom {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .password {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .confirmation_mot_de_passe {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .email {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .Captcha {
+            margin-top: 10px;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .identifiant {
+            background-color: rgb(232, 226, 226);
+            padding: 0, 10px;
+            height: 30px;
+        }
+
+        .prenom {
+            background-color: rgb(232, 226, 226);
+            padding: 0, 10px;
+            height: 30px;
+
+
+        }
+
+        .confirmation_mot_de_passe {
+            background-color: rgb(232, 226, 226);
+            padding: 0, 10px;
+            height: 30px;
+        }
+
+        .Captcha {
+            background-color: rgb(212, 234, 242);
+            padding: 0, 10px;
+            height: 30px;
+        }
+
+        .btn-green {
+            background-color: green;
+            color: white;
+            border-radius: 5px;
+            padding: 10px 20px;
+            margin-top: 10px;
+            margin-left: 35%;
+        }
+
+        .btn-red {
+            background-color: red;
+            color: white;
+            border-radius: 5px;
+            padding: 10px 20px;
+            margin-top: 10px;
+            margin-left: 5%;
+        }
+
+        .divbtn {
+            background-color: rgb(42, 190, 249);
+            border-color: rgb(42, 190, 249);
+            padding: 4px;
+            color: black;
+            border-radius: 5px;
+            width: 100px;
+            height: 35px;
+            margin-left: 1%;
+            margin-bottom: 10px;
+            margin-right: 5%;
+            margin-top: 1%;
+        }
+
+        h4 {
+            text-align: center;
+            background-color: lightgrey;
+            padding: 10px;
+            color: black;
+            margin-left: 25%;
+            margin-right: 25%;
+        }
+
+        input {
+            margin-left: 73%;
+            justify-items: left;
+            vertical-align: middle;
+            margin-top: 2px;
+        }
+
+        #aaa {
+            margin-left: 65%;
+            margin-right: 20%;
+            background-color: rgb(232, 226, 226);
+            padding: 1px;
+        }
+        .img {
+            margin-left: 47%;
+            padding: 4px; ;
+            width: 5%;
+        }
+    </style>
+    <section>
+        <h4>Création de votre compte d'accès</h4>
+        <ul>
+            <li>Tous les champs sont obligatoires</li><br>
+            <li>Le mot de passe doit contenir 8 caractères minimum avec un <br> mélange de chiffres et de lettres
+
+            </li><br>
+        </ul>
+        <fieldset>
+            <form action="">
+
+                    <label>Type d'identifiant:</label>
+                    <select id="aaa">
+                        <option value="">Sélectionner le type d'identifient</option>
+                        <option value="matricule étudiant">Matricule étudiant</option>
+                        <option value="numéro d'inscription">Numéro d'inscription</option>
+                        <option value="numéro de carte étudiant">Numéro de carte étudiant</option>
+                        <option value="Numéro de dossier académique">Numéro de dossier académique</option>
+                    </select><br>
+                    <div class="identifiant">
+                        <label>Votre identifiant</label>
+                        <input type="text" id="identifiant" placeholder="Votre identifiant" name="identifiant">
+                    </div>
+                    <div class="nom">
+                        <label>Nom:</label>
+                        <input type="text" id="nom" placeholder=" Nom de famille" name="nom">
+                    </div>
+                    <div class="prenom">
+                        <label>Prénoms:</label>
+                        <input type="text" id="prénoms" placeholder=" Prénoms" name="prénoms">
+                    </div>
+                    <div class="password">
+                        <label>Mot de passe:</label>
+                        <input type="password" id="mot de passe"
+                            placeholder="Créer un mot de passe pour la connexion à votre compte" name="mot de passe">
+                    </div>
+                    <div class="confirmation_mot_de_passe">
+                        <label>Confirmation du mot de passe:</label>
+                        <input type="password" id="confirmation_mot_de_passe" placeholder="Confirmer votre mot de passe"
+                            name="confirmation_mot_de_passe">
+                    </div>
+                    <div class="email">
+                        <label>E-mail personel:</label>
+                        <input type="email" id="E-mail" placeholder="E-mail personnel" name="E-mail">
+                    </div>
+                    <div class="ligne-captcha">
+                        <label for="captchaInput">Captcha :</label><br>
+                        <img src="6LcNq0UsAAAAACYiZHAPKWANKJgOqWEjwTvmN9ej" alt="Captcha">
+                        <input type="text" id="captchaInput" name="captchaInput"
+                            placeholder="Écris le texte du captcha">
+                    </div>
+
+
+                    <div>
+                        <button class="divbtn">Regénerer</button>
+                    </div>
+        </fieldset>
+        <button class="btn-green">Valider</button>
+        <button class="btn-red">Annuler</button>
+    </section>
+</body>
+
+</html>
